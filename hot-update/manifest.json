@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "2027.1.20",
-  "publishedAt": "2027-01-01T00:04:53+0800",
+  "version": "2027.1.21",
+  "publishedAt": "2027-01-01T00:48:18+0800",
   "components": {
     "secret1": {
       "version": "2026.12.27.1",
@@ -32,28 +32,28 @@
       ]
     },
     "master": {
-      "version": "2027.1.20",
-      "archive_name": "master-2027.1.20.zip",
-      "archive_size": 194666810,
-      "archive_sha256": "b5052d86c6fe9d18515cb96d6ac7fe34c0f4be428dd0d6e11449d8572b763753",
+      "version": "2027.1.21",
+      "archive_name": "master-2027.1.21.zip",
+      "archive_size": 194667804,
+      "archive_sha256": "7888b6067406f2d87110cb1bc1d16feb533590a0a293d218e75dbd73b92a5963",
       "parts": [
         {
-          "name": "master-2027.1.20.zip.part001",
-          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.20/master-2027.1.20.zip.part001",
+          "name": "master-2027.1.21.zip.part001",
+          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.21/master-2027.1.21.zip.part001",
           "size": 94371840,
-          "sha256": "0a1f26040575a03ffa0430411dfdb18b8341e1c7b1a2dede9147ce412e363a90"
+          "sha256": "0d83d2dab0962b72e39725751a4667e70463e890a54be18325d67165932e1258"
         },
         {
-          "name": "master-2027.1.20.zip.part002",
-          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.20/master-2027.1.20.zip.part002",
+          "name": "master-2027.1.21.zip.part002",
+          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.21/master-2027.1.21.zip.part002",
           "size": 94371840,
-          "sha256": "de30efc6a8e1eafafcfbd71b8e5a26069cd89100881c5f89dc40f3f2de3b4be4"
+          "sha256": "1d6db19c2d6c2e95c711609d76f5a26a17f15899094863ef51094ed35072822f"
         },
         {
-          "name": "master-2027.1.20.zip.part003",
-          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.20/master-2027.1.20.zip.part003",
-          "size": 5923130,
-          "sha256": "991f57d5191aad598fa5bff2c7472eacdc6cb0b1637cdc8faf12de42bd251855"
+          "name": "master-2027.1.21.zip.part003",
+          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.21/master-2027.1.21.zip.part003",
+          "size": 5924124,
+          "sha256": "9ec8afc2b61094d1eb3aa2da885abd48c271b564c839639ccdf1128cbe602d0e"
         }
       ]
     },
@@ -106,9 +106,9 @@
     "sha256": "33f4a4a91ae70733736bf6f07500511158c5c4c7cb6f64d70adb1766f2ee2c11"
   },
   "announcement": {
-    "version": "2027.1.20",
-    "notes": "紧急修复 v2027.1.19 在 00:00–03:00 启动时刷新周期计算报错、导致一键托管无法启动的问题；同时修复一键托管第一次点开始后界面仍显示待机、停止按钮不可按的状态覆盖问题。",
-    "publishedAt": "2027-01-01T00:04:53+0800"
+    "version": "2027.1.21",
+    "notes": "修复自动抽 BOX「获得指定道具」统计始终为 0：改为读取结果层实际奖励列表；修正一键托管刷新点为 05:00 / 15:00 / 21:00（对应游戏服务器 UTC 07:00 / 13:00 / 21:00），同步更新界面文案与说明。",
+    "publishedAt": "2027-01-01T00:48:18+0800"
   },
   "announcements": {
     "2026.12.28.9": {
@@ -225,6 +225,11 @@
       "version": "2027.1.20",
       "notes": "紧急修复 v2027.1.19 在 00:00–03:00 启动时刷新周期计算报错、导致一键托管无法启动的问题；同时修复一键托管第一次点开始后界面仍显示待机、停止按钮不可按的状态覆盖问题。",
       "publishedAt": "2027-01-01T00:04:53+0800"
+    },
+    "2027.1.21": {
+      "version": "2027.1.21",
+      "notes": "修复自动抽 BOX「获得指定道具」统计始终为 0：改为读取结果层实际奖励列表；修正一键托管刷新点为 05:00 / 15:00 / 21:00（对应游戏服务器 UTC 07:00 / 13:00 / 21:00），同步更新界面文案与说明。",
+      "publishedAt": "2027-01-01T00:48:18+0800"
     }
   }
 }
