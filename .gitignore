@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+_update_cache/
+_release/
+_exe/
+.launcher_state.json
+*.log
