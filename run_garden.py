@@ -19,7 +19,7 @@ from tkinter import messagebox
 
 import garden_updater as gu
 
-LAUNCHER_VERSION = "2027.1.6"
+LAUNCHER_VERSION = "2027.1.15"
 
 # 每个版本的简要更新概要：更新后首次启动弹出一次，也可随时点右上角喇叭查看。
 RELEASE_ANNOUNCEMENTS = {
