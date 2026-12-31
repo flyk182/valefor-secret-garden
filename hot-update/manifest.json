@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "2027.1.16",
-  "publishedAt": "2026-12-31T22:34:42+0800",
+  "version": "2027.1.17",
+  "publishedAt": "2026-12-31T23:22:30+0800",
   "components": {
     "secret1": {
       "version": "2026.12.27.1",
@@ -32,28 +32,28 @@
       ]
     },
     "master": {
-      "version": "2027.1.16",
-      "archive_name": "master-2027.1.16.zip",
-      "archive_size": 194664800,
-      "archive_sha256": "f9965786dda1d539f3fa6e97e166f13ae05f0589661a50dafb0309ba2fda6118",
+      "version": "2027.1.17",
+      "archive_name": "master-2027.1.17.zip",
+      "archive_size": 194665419,
+      "archive_sha256": "fabcaf69ba2ecd3ec58bea127ab2c00ac5d2dd29165c804a3e3022b8f486986c",
       "parts": [
         {
-          "name": "master-2027.1.16.zip.part001",
-          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.16/master-2027.1.16.zip.part001",
+          "name": "master-2027.1.17.zip.part001",
+          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.17/master-2027.1.17.zip.part001",
           "size": 94371840,
-          "sha256": "efe65771f558c9ab80aac454f1a9364baaf4c30e1b1b4c6588160b25051b73c7"
+          "sha256": "3b6a00c842adfd6fe6f40d98698ad05895a33ef0bd1f18fbc81a46011b23667a"
         },
         {
-          "name": "master-2027.1.16.zip.part002",
-          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.16/master-2027.1.16.zip.part002",
+          "name": "master-2027.1.17.zip.part002",
+          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.17/master-2027.1.17.zip.part002",
           "size": 94371840,
-          "sha256": "9ef17c86831f5530c30eeda754959c4ba4b008ca6c82c67e411edaf29e5cae90"
+          "sha256": "b4534c939419aa38b4cc5a705063ee2387ab9bab08989232aacc632320e3321b"
         },
         {
-          "name": "master-2027.1.16.zip.part003",
-          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.16/master-2027.1.16.zip.part003",
-          "size": 5921120,
-          "sha256": "56eb8bbe26ba5557e7a8f93d21d3b8da1ac367e43b41789624baa9551b1bcb1c"
+          "name": "master-2027.1.17.zip.part003",
+          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.17/master-2027.1.17.zip.part003",
+          "size": 5921739,
+          "sha256": "2d0b631ede99189ec79f68da6e3de621aeb41317b0ef002e2b90dee0fde9cc5b"
         }
       ]
     },
@@ -106,9 +106,9 @@
     "sha256": "33f4a4a91ae70733736bf6f07500511158c5c4c7cb6f64d70adb1766f2ee2c11"
   },
   "announcement": {
-    "version": "2027.1.16",
-    "notes": "一键托管 HELL 召唤镜不足时自动前往活动任务补充（优先 CHALLENGE 03，次数用完再 CHALLENGE 02；EX+ 不补）；优化桥接口探测与轮询，响应更快；修复检视队伍部分角色头像不显示；状态栏新增 EX+ 轮次统计；内存重启阈值调整为小黑屋 7000MB、秘密小屋 1/2 3600MB，并改为与任务管理器一致的专用工作集口径，避免误重启。",
-    "publishedAt": "2026-12-31T22:34:42+0800"
+    "version": "2027.1.17",
+    "notes": "修复自动抽 BOX 在结果层关闭后把短暂禁用的多箱抽取按钮误判为已抽完、提前停止的问题；按钮未就绪时持续复查最多 8 秒，优先读取可点击节点，并按按钮实际消耗判断抽签器是否足够。一键托管、单独自动抽 BOX 及秘密小屋 1/2 同步生效。",
+    "publishedAt": "2026-12-31T23:22:30+0800"
   },
   "announcements": {
     "2026.12.28.9": {
@@ -205,6 +205,11 @@
       "version": "2027.1.16",
       "notes": "一键托管 HELL 召唤镜不足时自动前往活动任务补充（优先 CHALLENGE 03，次数用完再 CHALLENGE 02；EX+ 不补）；优化桥接口探测与轮询，响应更快；修复检视队伍部分角色头像不显示；状态栏新增 EX+ 轮次统计；内存重启阈值调整为小黑屋 7000MB、秘密小屋 1/2 3600MB，并改为与任务管理器一致的专用工作集口径，避免误重启。",
       "publishedAt": "2026-12-31T22:34:42+0800"
+    },
+    "2027.1.17": {
+      "version": "2027.1.17",
+      "notes": "修复自动抽 BOX 在结果层关闭后把短暂禁用的多箱抽取按钮误判为已抽完、提前停止的问题；按钮未就绪时持续复查最多 8 秒，优先读取可点击节点，并按按钮实际消耗判断抽签器是否足够。一键托管、单独自动抽 BOX 及秘密小屋 1/2 同步生效。",
+      "publishedAt": "2026-12-31T23:22:30+0800"
     }
   }
 }
