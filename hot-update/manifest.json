@@ -99,11 +99,11 @@
     }
   },
   "launcher": {
-    "version": "2027.1.6",
+    "version": "2027.1.15",
     "name": "华利弗的秘密花园.exe",
-    "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.15/ValeforSecretGarden-2027.1.6.exe",
-    "size": 12565516,
-    "sha256": "a4dc96638ea4ce090cbf3e381e60f4b349217a8680117b571cb8fc3c45482634"
+    "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.15/ValeforSecretGarden-2027.1.15.exe",
+    "size": 8935333,
+    "sha256": "7bc8f0c76238fdf5343391e0b1840fe6234f7a00678b277e3344eb979b314fbf"
   },
   "announcement": {
     "version": "2027.1.15",
