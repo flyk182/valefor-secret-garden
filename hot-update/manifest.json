@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "2027.1.21",
-  "publishedAt": "2027-01-01T00:48:18+0800",
+  "version": "2027.1.22",
+  "publishedAt": "2027-01-01T15:11:50+0800",
   "components": {
     "secret1": {
       "version": "2026.12.27.1",
@@ -32,28 +32,28 @@
       ]
     },
     "master": {
-      "version": "2027.1.21",
-      "archive_name": "master-2027.1.21.zip",
-      "archive_size": 194667804,
-      "archive_sha256": "7888b6067406f2d87110cb1bc1d16feb533590a0a293d218e75dbd73b92a5963",
+      "version": "2027.1.22",
+      "archive_name": "master-2027.1.22.zip",
+      "archive_size": 194668389,
+      "archive_sha256": "12c4d2ac6d8c61ded735a3efd625f3596078d9e3c830c860344957b6ee9458ed",
       "parts": [
         {
-          "name": "master-2027.1.21.zip.part001",
-          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.21/master-2027.1.21.zip.part001",
+          "name": "master-2027.1.22.zip.part001",
+          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.22/master-2027.1.22.zip.part001",
           "size": 94371840,
-          "sha256": "0d83d2dab0962b72e39725751a4667e70463e890a54be18325d67165932e1258"
+          "sha256": "2f950d3505dd77420834d8831453bf0ed2fa35feb3d5e50370c76241ef0989c7"
         },
         {
-          "name": "master-2027.1.21.zip.part002",
-          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.21/master-2027.1.21.zip.part002",
+          "name": "master-2027.1.22.zip.part002",
+          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.22/master-2027.1.22.zip.part002",
           "size": 94371840,
-          "sha256": "1d6db19c2d6c2e95c711609d76f5a26a17f15899094863ef51094ed35072822f"
+          "sha256": "0b26ef4be6c3bcd3a608bec43719670017a561682af23e18415a16c1d35db793"
         },
         {
-          "name": "master-2027.1.21.zip.part003",
-          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.21/master-2027.1.21.zip.part003",
-          "size": 5924124,
-          "sha256": "9ec8afc2b61094d1eb3aa2da885abd48c271b564c839639ccdf1128cbe602d0e"
+          "name": "master-2027.1.22.zip.part003",
+          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.22/master-2027.1.22.zip.part003",
+          "size": 5924709,
+          "sha256": "8711081929068f14efa70c9279c175eb99bf6f0c0182cab5e24dbff6bfe04913"
         }
       ]
     },
@@ -106,9 +106,9 @@
     "sha256": "33f4a4a91ae70733736bf6f07500511158c5c4c7cb6f64d70adb1766f2ee2c11"
   },
   "announcement": {
-    "version": "2027.1.21",
-    "notes": "修复自动抽 BOX「获得指定道具」统计始终为 0：改为读取结果层实际奖励列表；修正一键托管刷新点为 05:00 / 15:00 / 21:00（对应游戏服务器 UTC 07:00 / 13:00 / 21:00），同步更新界面文案与说明。",
-    "publishedAt": "2027-01-01T00:48:18+0800"
+    "version": "2027.1.22",
+    "notes": "修复检视当前队伍兜底计算漏算第三件装备导致华利弗等角色属性偏低的问题；兜底改用角色当前完整装备列表。",
+    "publishedAt": "2027-01-01T15:11:50+0800"
   },
   "announcements": {
     "2026.12.28.9": {
@@ -230,6 +230,11 @@
       "version": "2027.1.21",
       "notes": "修复自动抽 BOX「获得指定道具」统计始终为 0：改为读取结果层实际奖励列表；修正一键托管刷新点为 05:00 / 15:00 / 21:00（对应游戏服务器 UTC 07:00 / 13:00 / 21:00），同步更新界面文案与说明。",
       "publishedAt": "2027-01-01T00:48:18+0800"
+    },
+    "2027.1.22": {
+      "version": "2027.1.22",
+      "notes": "修复检视当前队伍兜底计算漏算第三件装备导致华利弗等角色属性偏低的问题；兜底改用角色当前完整装备列表。",
+      "publishedAt": "2027-01-01T15:11:50+0800"
     }
   }
 }
