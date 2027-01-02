@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "2027.1.25",
-  "publishedAt": "2027-01-02T16:38:06+0800",
+  "version": "2027.1.26",
+  "publishedAt": "2027-01-02T17:30:35+0800",
   "components": {
     "secret1": {
       "version": "2026.12.27.1",
@@ -32,28 +32,28 @@
       ]
     },
     "master": {
-      "version": "2027.1.25",
-      "archive_name": "master-2027.1.25.zip",
-      "archive_size": 194707894,
-      "archive_sha256": "dd8d32eca495315e1a6e32946b7adcabc6bd1f70a8539890a566c76f33215fff",
+      "version": "2027.1.26",
+      "archive_name": "master-2027.1.26.zip",
+      "archive_size": 194712467,
+      "archive_sha256": "4e1b7a22ff81e83706fa99e13531cf3ade908352eb585bcd6eb9da62167db492",
       "parts": [
         {
-          "name": "master-2027.1.25.zip.part001",
-          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.25/master-2027.1.25.zip.part001",
+          "name": "master-2027.1.26.zip.part001",
+          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.26/master-2027.1.26.zip.part001",
           "size": 94371840,
-          "sha256": "29a989caff0c17c49705f4fcb424c78c6b5167a1cffd1176e009c71207f1aff8"
+          "sha256": "48de143d5066f79d82ceaec305d5b275f848a041e0e809455e0d2cbee463eec8"
         },
         {
-          "name": "master-2027.1.25.zip.part002",
-          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.25/master-2027.1.25.zip.part002",
+          "name": "master-2027.1.26.zip.part002",
+          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.26/master-2027.1.26.zip.part002",
           "size": 94371840,
-          "sha256": "447723e101f57be2120a9989dc9775334ffa1ee7fa241302492485030690f2e3"
+          "sha256": "625bdd064b81278d4229f42d01be50949e17c7691a5be72bb771fd295f860750"
         },
         {
-          "name": "master-2027.1.25.zip.part003",
-          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.25/master-2027.1.25.zip.part003",
-          "size": 5964214,
-          "sha256": "738910b1e661ad9fb2c0464e4e7c15066911d2673d3492c5d8da581b783e0c1b"
+          "name": "master-2027.1.26.zip.part003",
+          "url": "https://github.com/flyk182/valefor-secret-garden/releases/download/v2027.1.26/master-2027.1.26.zip.part003",
+          "size": 5968787,
+          "sha256": "1979beb970113cce0991303a06b574f2bb1e4d27b5dc3a59b0a2dc77ef6a30b5"
         }
       ]
     },
@@ -106,9 +106,9 @@
     "sha256": "33f4a4a91ae70733736bf6f07500511158c5c4c7cb6f64d70adb1766f2ee2c11"
   },
   "announcement": {
-    "version": "2027.1.25",
-    "notes": "自动日常各环节先判断是否已完成，已完成则跳过、未完成才进入页面执行；每日团体战任务未完成时打完 1 只 Boss 即停；简化各步骤说明文案。",
-    "publishedAt": "2027-01-02T16:38:06+0800"
+    "version": "2027.1.26",
+    "notes": "团体战支援、无限池支援新增最低 BOSS 血量筛选（1-100%）；人数限制锁定 1-20，过滤 0 人房；一键托管保持隔离并防止进入 0 人房。",
+    "publishedAt": "2027-01-02T17:30:35+0800"
   },
   "announcements": {
     "2026.12.28.9": {
@@ -245,6 +245,11 @@
       "version": "2027.1.25",
       "notes": "自动日常各环节先判断是否已完成，已完成则跳过、未完成才进入页面执行；每日团体战任务未完成时打完 1 只 Boss 即停；简化各步骤说明文案。",
       "publishedAt": "2027-01-02T16:38:06+0800"
+    },
+    "2027.1.26": {
+      "version": "2027.1.26",
+      "notes": "团体战支援、无限池支援新增最低 BOSS 血量筛选（1-100%）；人数限制锁定 1-20，过滤 0 人房；一键托管保持隔离并防止进入 0 人房。",
+      "publishedAt": "2027-01-02T17:30:35+0800"
     }
   }
 }
